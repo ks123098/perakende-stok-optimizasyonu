@@ -1,0 +1,501 @@
+﻿product_id,product_name,category,brand,price,cost,supplier,location,min_stock_level,max_stock_level,lead_time_days,shelf_life_days
+PRD0001,Adidas Mat 197,Spor & Outdoor,Adidas,975.65,598.31,ABC Tedarik Ltd.,Adana Şube,9,495,10,999
+PRD0002,Fisher-Price Bebek 584,Oyuncak,Fisher-Price,51.93,39.06,XYZ Dağıtım A.Ş.,Gaziantep Şube,5,150,12,999
+PRD0003,Penguin Çizim Seti 354,Kitap & Hobi,Penguin,123.24,95.43,XYZ Dağıtım A.Ş.,Gaziantep Şube,19,396,7,999
+PRD0004,HarperCollins Bilim Kitabı 24,Kitap & Hobi,HarperCollins,167.35,102.16,Hızlı Tedarik,İzmir Şube,23,482,14,999
+PRD0005,Danone Meyve Suyu 968,Gıda & İçecek,Danone,20.39,12.64,ABC Tedarik Ltd.,İzmir Şube,28,126,9,277
+PRD0006,Penguin Çizim Seti 736,Kitap & Hobi,Penguin,47.36,35.43,XYZ Dağıtım A.Ş.,Gaziantep Şube,32,461,3,999
+PRD0007,Mattel Araba 144,Oyuncak,Mattel,590.93,434.64,Güvenilir Dağıtım,Konya Şube,20,407,8,999
+PRD0008,Mattel Top 148,Oyuncak,Mattel,543.56,374.41,Kalite Tedarik,İstanbul Merkez,28,216,11,999
+PRD0009,HarperCollins Roman 131,Kitap & Hobi,HarperCollins,37.72,23.78,Hızlı Tedarik,Antalya Şube,49,411,13,999
+PRD0010,Fisher-Price Yapı Blokları 983,Oyuncak,Fisher-Price,122.48,82.75,Güvenilir Dağıtım,Gaziantep Şube,27,216,13,999
+PRD0011,Random House Bilim Kitabı 526,Kitap & Hobi,Random House,128.77,95.49,ABC Tedarik Ltd.,Konya Şube,45,172,2,999
+PRD0012,Nike Pantolon 251,Giyim,Nike,453.37,350.38,Kalite Tedarik,Ankara Şube,8,417,11,999
+PRD0013,Philips Çarşaf 27,Ev & Yaşam,Philips,2689.79,1728.54,Hızlı Tedarik,Konya Şube,8,148,4,999
+PRD0014,Samsung Televizyon 440,Elektronik,Samsung,5985.13,3619.48,XYZ Dağıtım A.Ş.,İzmir Şube,34,103,1,999
+PRD0015,Vestel Yastık 990,Ev & Yaşam,Vestel,2969.4,2305.77,Hızlı Tedarik,İzmir Şube,34,440,8,999
+PRD0016,Apple Telefon 570,Elektronik,Apple,1840.05,1442.97,Güvenilir Dağıtım,Konya Şube,47,366,3,999
+PRD0017,L'Oreal Şampuan 505,Kozmetik,L'Oreal,82.09,54.12,Kalite Tedarik,Bursa Şube,26,139,13,999
+PRD0018,Random House Çizim Seti 218,Kitap & Hobi,Random House,72.44,51.5,Güvenilir Dağıtım,İzmir Şube,6,227,2,999
+PRD0019,Huawei Tablet 129,Elektronik,Huawei,7658.33,4693.26,XYZ Dağıtım A.Ş.,Ankara Şube,18,373,12,999
+PRD0020,Mattel Top 938,Oyuncak,Mattel,75.68,57.39,Güvenilir Dağıtım,Ankara Şube,31,444,14,999
+PRD0021,Unilever Kuruyemiş 147,Gıda & İçecek,Unilever,149.56,119.22,Güvenilir Dağıtım,İzmir Şube,43,161,9,175
+PRD0022,Nivea Fondöten 128,Kozmetik,Nivea,390.49,238.16,Kalite Tedarik,Bursa Şube,48,430,4,999
+PRD0023,Maybelline Şampuan 240,Kozmetik,Maybelline,82.37,64.55,Hızlı Tedarik,İstanbul Merkez,6,376,9,999
+PRD0024,L'Oreal Şampuan 102,Kozmetik,L'Oreal,141.93,111.57,Kalite Tedarik,Adana Şube,29,383,2,999
+PRD0025,Random House Roman 720,Kitap & Hobi,Random House,63.12,43.59,Güvenilir Dağıtım,Gaziantep Şube,26,333,5,999
+PRD0026,Nike Su Şişesi 957,Spor & Outdoor,Nike,815.1,553.79,Kalite Tedarik,İstanbul Merkez,49,161,6,999
+PRD0027,Nivea Parfüm 648,Kozmetik,Nivea,50.98,39.41,Hızlı Tedarik,Adana Şube,39,173,1,999
+PRD0028,Under Armour Spor Çantası 722,Spor & Outdoor,Under Armour,1031.06,659.55,Hızlı Tedarik,Konya Şube,28,230,10,999
+PRD0029,Adidas Elbise 628,Giyim,Adidas,709.63,483.25,Hızlı Tedarik,Antalya Şube,41,168,13,999
+PRD0030,LEGO Araba 63,Oyuncak,LEGO,317.43,215.96,Güvenilir Dağıtım,Antalya Şube,43,181,6,999
+PRD0031,Vestel Masa 330,Ev & Yaşam,Vestel,1082.18,681.7,Güvenilir Dağıtım,İstanbul Merkez,14,440,5,999
+PRD0032,Nike Elbise 78,Giyim,Nike,398.49,273.01,XYZ Dağıtım A.Ş.,Gaziantep Şube,34,245,3,999
+PRD0033,Adidas Mat 628,Spor & Outdoor,Adidas,1016.9,756.73,ABC Tedarik Ltd.,Adana Şube,30,247,14,999
+PRD0034,Pepsi Kahve 489,Gıda & İçecek,Pepsi,104.29,83.07,Hızlı Tedarik,Ankara Şube,38,321,1,82
+PRD0035,Unilever Kahve 271,Gıda & İçecek,Unilever,120.46,78.81,XYZ Dağıtım A.Ş.,Konya Şube,34,176,2,111
+PRD0036,Unilever Meyve Suyu 469,Gıda & İçecek,Unilever,68.37,52.28,Modern Lojistik,Konya Şube,41,321,8,284
+PRD0037,Fisher-Price Oyun Seti 303,Oyuncak,Fisher-Price,58.94,43.23,Kalite Tedarik,Bursa Şube,8,409,14,999
+PRD0038,Unilever Su 598,Gıda & İçecek,Unilever,117.27,86.02,Hızlı Tedarik,Adana Şube,41,320,2,329
+PRD0039,Playmobil Araba 437,Oyuncak,Playmobil,394.63,263.03,XYZ Dağıtım A.Ş.,Gaziantep Şube,17,197,12,999
+PRD0040,Columbia Mat 676,Spor & Outdoor,Columbia,431.31,299.91,Modern Lojistik,Konya Şube,33,274,14,999
+PRD0041,Nivea Krem 492,Kozmetik,Nivea,35.82,28.33,XYZ Dağıtım A.Ş.,Konya Şube,15,426,10,999
+PRD0042,Adidas Gömlek 596,Giyim,Adidas,630.93,394.07,ABC Tedarik Ltd.,İzmir Şube,12,329,9,999
+PRD0043,LEGO Yapı Blokları 122,Oyuncak,LEGO,356.93,260.52,Hızlı Tedarik,Konya Şube,17,351,13,999
+PRD0044,Under Armour Su Şişesi 845,Spor & Outdoor,Under Armour,279.56,169.43,Hızlı Tedarik,Gaziantep Şube,24,451,13,999
+PRD0045,Sony Telefon 521,Elektronik,Sony,2684.23,2025.94,ABC Tedarik Ltd.,Antalya Şube,25,310,8,999
+PRD0046,Apple Laptop 275,Elektronik,Apple,6811.41,4866.75,ABC Tedarik Ltd.,Gaziantep Şube,19,247,14,999
+PRD0047,H&M T-Shirt 349,Giyim,H&M,346.66,232.89,Hızlı Tedarik,Konya Şube,43,492,10,999
+PRD0048,LEGO Oyun Seti 36,Oyuncak,LEGO,379.02,262.76,Kalite Tedarik,İzmir Şube,20,294,5,999
+PRD0049,LG Televizyon 993,Elektronik,LG,3448.07,2752.93,Modern Lojistik,İzmir Şube,45,368,1,999
+PRD0050,LEGO Araba 219,Oyuncak,LEGO,506.32,305.01,XYZ Dağıtım A.Ş.,Ankara Şube,25,333,5,999
+PRD0051,Mavi Pantolon 423,Giyim,Mavi,540.25,371.12,Hızlı Tedarik,Adana Şube,45,491,2,999
+PRD0052,Playmobil Araba 728,Oyuncak,Playmobil,253.71,191.94,Kalite Tedarik,Ankara Şube,11,428,11,999
+PRD0053,Koton T-Shirt 499,Giyim,Koton,520.97,373.24,Hızlı Tedarik,Bursa Şube,44,291,11,999
+PRD0054,Fisher-Price Puzzle 979,Oyuncak,Fisher-Price,573.08,442.62,Hızlı Tedarik,İstanbul Merkez,22,112,3,999
+PRD0055,IKEA Lamba 294,Ev & Yaşam,IKEA,665.52,488.07,Kalite Tedarik,Antalya Şube,40,236,3,999
+PRD0056,Vestel Halı 181,Ev & Yaşam,Vestel,1239.19,901.06,Hızlı Tedarik,İstanbul Merkez,15,357,9,999
+PRD0057,Columbia Su Şişesi 258,Spor & Outdoor,Columbia,854.59,536.88,XYZ Dağıtım A.Ş.,Bursa Şube,9,132,8,999
+PRD0058,Huawei Telefon 209,Elektronik,Huawei,3423.43,2728.56,Hızlı Tedarik,Bursa Şube,40,387,8,999
+PRD0059,Maybelline Şampuan 465,Kozmetik,Maybelline,42.68,31.39,Hızlı Tedarik,Konya Şube,13,243,7,999
+PRD0060,HarperCollins Çizim Seti 362,Kitap & Hobi,HarperCollins,156.5,114.76,XYZ Dağıtım A.Ş.,Ankara Şube,29,491,7,999
+PRD0061,Apple Kamera 601,Elektronik,Apple,9045.01,5584.78,ABC Tedarik Ltd.,Gaziantep Şube,26,162,12,999
+PRD0062,Random House Bilim Kitabı 40,Kitap & Hobi,Random House,80.75,58.96,Hızlı Tedarik,İzmir Şube,38,373,1,999
+PRD0063,Nike Spor Çantası 314,Spor & Outdoor,Nike,913.94,597.0,Modern Lojistik,İzmir Şube,12,346,7,999
+PRD0064,Apple Tablet 2,Elektronik,Apple,5798.91,4326.05,ABC Tedarik Ltd.,İzmir Şube,48,135,6,999
+PRD0065,LEGO Top 591,Oyuncak,LEGO,322.88,243.09,ABC Tedarik Ltd.,Adana Şube,10,415,13,999
+PRD0066,Pepsi Meyve Suyu 217,Gıda & İçecek,Pepsi,69.63,50.7,ABC Tedarik Ltd.,İzmir Şube,12,104,3,122
+PRD0067,Danone Su 955,Gıda & İçecek,Danone,78.15,58.76,Kalite Tedarik,İzmir Şube,20,370,12,246
+PRD0068,Mavi Spor Ayakkabı 609,Giyim,Mavi,108.62,82.02,ABC Tedarik Ltd.,Antalya Şube,26,481,9,999
+PRD0069,Philips Lamba 722,Ev & Yaşam,Philips,901.46,678.24,Güvenilir Dağıtım,Adana Şube,42,191,10,999
+PRD0070,Adidas Elbise 661,Giyim,Adidas,63.52,40.15,Modern Lojistik,Antalya Şube,29,407,2,999
+PRD0071,Beko Masa 23,Ev & Yaşam,Beko,107.68,80.11,Modern Lojistik,Antalya Şube,13,390,7,999
+PRD0072,Puma Şort 14,Spor & Outdoor,Puma,659.04,484.77,XYZ Dağıtım A.Ş.,Ankara Şube,10,138,3,999
+PRD0073,HarperCollins Müzik Aleti 461,Kitap & Hobi,HarperCollins,161.48,116.49,ABC Tedarik Ltd.,Antalya Şube,39,437,11,999
+PRD0074,Garnier Ruj 313,Kozmetik,Garnier,285.79,209.99,Modern Lojistik,Ankara Şube,24,153,14,999
+PRD0075,Columbia Mat 483,Spor & Outdoor,Columbia,977.0,725.81,Güvenilir Dağıtım,Ankara Şube,30,252,7,999
+PRD0076,Adidas Elbise 840,Giyim,Adidas,781.8,529.99,Kalite Tedarik,Ankara Şube,32,418,13,999
+PRD0077,Adidas Ceket 494,Giyim,Adidas,153.0,94.06,ABC Tedarik Ltd.,Adana Şube,39,190,5,999
+PRD0078,Arçelik Lamba 941,Ev & Yaşam,Arçelik,2364.61,1810.1,Hızlı Tedarik,Ankara Şube,50,174,12,999
+PRD0079,Mattel Oyun Seti 297,Oyuncak,Mattel,563.79,410.27,ABC Tedarik Ltd.,Antalya Şube,26,217,9,999
+PRD0080,Samsung Tablet 560,Elektronik,Samsung,8808.53,5758.52,Hızlı Tedarik,Ankara Şube,13,219,10,999
+PRD0081,Pepsi Meyve Suyu 577,Gıda & İçecek,Pepsi,86.76,59.68,Kalite Tedarik,Antalya Şube,49,272,9,245
+PRD0082,Pepsi Meyve Suyu 650,Gıda & İçecek,Pepsi,55.54,44.34,XYZ Dağıtım A.Ş.,Adana Şube,35,221,10,81
+PRD0083,Sony Kulaklık 152,Elektronik,Sony,13844.3,8803.45,Modern Lojistik,Adana Şube,10,370,6,999
+PRD0084,Penguin Bilim Kitabı 795,Kitap & Hobi,Penguin,23.05,13.88,XYZ Dağıtım A.Ş.,Ankara Şube,5,460,13,999
+PRD0085,MAC Deodorant 474,Kozmetik,MAC,287.63,189.76,Hızlı Tedarik,Gaziantep Şube,48,181,7,999
+PRD0086,Penguin Müzik Aleti 87,Kitap & Hobi,Penguin,133.77,80.93,Güvenilir Dağıtım,Konya Şube,41,405,2,999
+PRD0087,H&M Elbise 589,Giyim,H&M,581.55,428.02,Hızlı Tedarik,Antalya Şube,9,196,8,999
+PRD0088,Beko Çarşaf 796,Ev & Yaşam,Beko,2460.87,1751.74,Güvenilir Dağıtım,Ankara Şube,37,474,8,999
+PRD0089,Penguin Çizim Seti 664,Kitap & Hobi,Penguin,135.35,106.86,Hızlı Tedarik,Gaziantep Şube,32,419,6,999
+PRD0090,Nestle Meyve Suyu 510,Gıda & İçecek,Nestle,93.4,64.14,Modern Lojistik,İzmir Şube,35,157,7,252
+PRD0091,Puma Şort 916,Spor & Outdoor,Puma,237.43,189.75,Modern Lojistik,Gaziantep Şube,17,430,1,999
+PRD0092,Pepsi Su 635,Gıda & İçecek,Pepsi,114.7,71.57,Modern Lojistik,Konya Şube,40,175,3,131
+PRD0093,L'Oreal Ruj 783,Kozmetik,L'Oreal,309.22,185.65,Kalite Tedarik,Gaziantep Şube,5,158,10,999
+PRD0094,LG Televizyon 606,Elektronik,LG,10470.68,7557.58,Hızlı Tedarik,Gaziantep Şube,44,364,14,999
+PRD0095,Danone Kahve 665,Gıda & İçecek,Danone,112.31,72.58,XYZ Dağıtım A.Ş.,Gaziantep Şube,6,373,3,293
+PRD0096,Hasbro Araba 807,Oyuncak,Hasbro,349.77,263.47,XYZ Dağıtım A.Ş.,İzmir Şube,13,370,7,999
+PRD0097,Nivea Krem 836,Kozmetik,Nivea,363.52,255.22,Hızlı Tedarik,Bursa Şube,34,442,8,999
+PRD0098,Nivea Ruj 608,Kozmetik,Nivea,275.04,174.1,ABC Tedarik Ltd.,Antalya Şube,18,400,8,999
+PRD0099,Penguin Puzzle 491,Kitap & Hobi,Penguin,67.04,40.4,ABC Tedarik Ltd.,İzmir Şube,45,425,12,999
+PRD0100,MAC Parfüm 604,Kozmetik,MAC,309.86,226.06,Hızlı Tedarik,Ankara Şube,32,292,9,999
+PRD0101,Sony Kamera 802,Elektronik,Sony,13321.84,9629.74,XYZ Dağıtım A.Ş.,İzmir Şube,15,377,2,999
+PRD0102,Mattel Yapı Blokları 322,Oyuncak,Mattel,367.61,238.33,ABC Tedarik Ltd.,İstanbul Merkez,17,354,5,999
+PRD0103,Beko Sandalye 992,Ev & Yaşam,Beko,1323.77,1008.21,Modern Lojistik,Bursa Şube,14,344,14,999
+PRD0104,Coca-Cola Bisküvi 668,Gıda & İçecek,Coca-Cola,87.86,61.22,Hızlı Tedarik,Bursa Şube,33,330,11,132
+PRD0105,Penguin Bilim Kitabı 936,Kitap & Hobi,Penguin,62.05,45.05,ABC Tedarik Ltd.,Konya Şube,19,359,14,999
+PRD0106,Nivea Fondöten 606,Kozmetik,Nivea,284.72,208.92,ABC Tedarik Ltd.,Gaziantep Şube,41,446,7,999
+PRD0107,Adidas Mat 277,Spor & Outdoor,Adidas,518.6,319.51,Güvenilir Dağıtım,Konya Şube,12,181,4,999
+PRD0108,Nike Su Şişesi 278,Spor & Outdoor,Nike,1073.05,744.17,XYZ Dağıtım A.Ş.,Konya Şube,26,407,11,999
+PRD0109,Adidas Su Şişesi 22,Spor & Outdoor,Adidas,801.74,484.05,XYZ Dağıtım A.Ş.,Bursa Şube,23,184,2,999
+PRD0110,Random House Puzzle 979,Kitap & Hobi,Random House,187.02,128.34,XYZ Dağıtım A.Ş.,Ankara Şube,27,190,6,999
+PRD0111,Nike Su Şişesi 173,Spor & Outdoor,Nike,275.05,188.51,Hızlı Tedarik,Ankara Şube,18,190,12,999
+PRD0112,Xiaomi Kulaklık 390,Elektronik,Xiaomi,10592.49,6755.57,Kalite Tedarik,Konya Şube,36,408,13,999
+PRD0113,H&M Pantolon 370,Giyim,H&M,623.47,437.09,Modern Lojistik,Konya Şube,28,481,8,999
+PRD0114,Penguin Çizim Seti 810,Kitap & Hobi,Penguin,128.17,78.68,Hızlı Tedarik,Ankara Şube,6,131,12,999
+PRD0115,Unilever Kahve 819,Gıda & İçecek,Unilever,92.97,56.11,XYZ Dağıtım A.Ş.,Antalya Şube,22,159,4,58
+PRD0116,Samsung Laptop 567,Elektronik,Samsung,3634.23,2352.98,Güvenilir Dağıtım,Ankara Şube,20,414,5,999
+PRD0117,MAC Fondöten 911,Kozmetik,MAC,287.73,184.86,ABC Tedarik Ltd.,Gaziantep Şube,16,154,13,999
+PRD0118,Huawei Laptop 347,Elektronik,Huawei,13636.83,10709.78,Güvenilir Dağıtım,Antalya Şube,21,417,9,999
+PRD0119,Penguin Roman 613,Kitap & Hobi,Penguin,46.81,31.81,Modern Lojistik,İstanbul Merkez,40,136,12,999
+PRD0120,Fisher-Price Bebek 585,Oyuncak,Fisher-Price,456.31,296.24,Hızlı Tedarik,Bursa Şube,28,296,2,999
+PRD0121,MAC Şampuan 845,Kozmetik,MAC,307.28,201.6,XYZ Dağıtım A.Ş.,Adana Şube,24,106,14,999
+PRD0122,Playmobil Oyun Seti 19,Oyuncak,Playmobil,190.31,126.03,Hızlı Tedarik,Adana Şube,49,213,9,999
+PRD0123,Hasbro Oyun Seti 601,Oyuncak,Hasbro,357.39,220.73,Hızlı Tedarik,Adana Şube,41,398,14,999
+PRD0124,Garnier Şampuan 582,Kozmetik,Garnier,297.08,196.53,Modern Lojistik,Adana Şube,50,385,5,999
+PRD0125,Adidas Spor Ayakkabı 464,Giyim,Adidas,446.54,309.59,Güvenilir Dağıtım,Antalya Şube,27,295,4,999
+PRD0126,Bosch Halı 581,Ev & Yaşam,Bosch,2610.03,1631.82,ABC Tedarik Ltd.,Gaziantep Şube,44,466,8,999
+PRD0127,Apple Kamera 882,Elektronik,Apple,4096.08,2944.65,ABC Tedarik Ltd.,Antalya Şube,13,487,14,999
+PRD0128,Coca-Cola Kuruyemiş 626,Gıda & İçecek,Coca-Cola,51.84,39.13,Hızlı Tedarik,Adana Şube,29,279,2,322
+PRD0129,Under Armour Şort 920,Spor & Outdoor,Under Armour,513.45,379.66,XYZ Dağıtım A.Ş.,Bursa Şube,5,412,11,999
+PRD0130,Random House Roman 13,Kitap & Hobi,Random House,46.28,31.22,Güvenilir Dağıtım,Ankara Şube,38,398,11,999
+PRD0131,Zara Spor Ayakkabı 503,Giyim,Zara,594.72,428.22,Modern Lojistik,Gaziantep Şube,44,149,8,999
+PRD0132,Danone Kahve 563,Gıda & İçecek,Danone,139.97,95.97,Kalite Tedarik,İzmir Şube,33,322,10,302
+PRD0133,Apple Kulaklık 795,Elektronik,Apple,7425.16,4697.95,Hızlı Tedarik,Konya Şube,9,424,8,999
+PRD0134,Nivea Şampuan 582,Kozmetik,Nivea,95.57,62.48,Modern Lojistik,Antalya Şube,23,267,13,999
+PRD0135,Nivea Fondöten 980,Kozmetik,Nivea,201.49,136.52,Modern Lojistik,Antalya Şube,48,164,2,999
+PRD0136,Vestel Lamba 391,Ev & Yaşam,Vestel,269.23,199.86,Modern Lojistik,Bursa Şube,16,200,7,999
+PRD0137,Bosch Sandalye 828,Ev & Yaşam,Bosch,1953.25,1269.31,Güvenilir Dağıtım,Antalya Şube,18,442,10,999
+PRD0138,Adidas T-Shirt 933,Giyim,Adidas,689.16,496.93,Güvenilir Dağıtım,Ankara Şube,9,461,2,999
+PRD0139,Xiaomi Tablet 393,Elektronik,Xiaomi,7417.75,5303.63,ABC Tedarik Ltd.,İzmir Şube,33,479,3,999
+PRD0140,Xiaomi Tablet 680,Elektronik,Xiaomi,13508.98,10177.65,Güvenilir Dağıtım,Bursa Şube,10,300,12,999
+PRD0141,MAC Deodorant 963,Kozmetik,MAC,198.77,149.01,Modern Lojistik,Bursa Şube,35,456,7,999
+PRD0142,Maybelline Krem 751,Kozmetik,Maybelline,76.76,57.23,Kalite Tedarik,İstanbul Merkez,42,269,7,999
+PRD0143,Arçelik Halı 457,Ev & Yaşam,Arçelik,2450.84,1817.3,Güvenilir Dağıtım,Ankara Şube,33,336,10,999
+PRD0144,H&M Elbise 314,Giyim,H&M,304.49,223.9,Hızlı Tedarik,Bursa Şube,27,337,4,999
+PRD0145,HarperCollins Müzik Aleti 359,Kitap & Hobi,HarperCollins,53.44,37.72,Güvenilir Dağıtım,Ankara Şube,20,154,3,999
+PRD0146,Columbia Su Şişesi 589,Spor & Outdoor,Columbia,1086.76,740.38,Hızlı Tedarik,Antalya Şube,41,437,8,999
+PRD0147,HarperCollins Roman 193,Kitap & Hobi,HarperCollins,116.78,74.0,Güvenilir Dağıtım,Ankara Şube,9,257,3,999
+PRD0148,Vestel Lamba 670,Ev & Yaşam,Vestel,538.75,334.89,Hızlı Tedarik,Antalya Şube,10,206,10,999
+PRD0149,Sony Laptop 857,Elektronik,Sony,13359.38,9985.61,Kalite Tedarik,Antalya Şube,18,334,11,999
+PRD0150,Xiaomi Laptop 946,Elektronik,Xiaomi,7426.25,5659.81,Hızlı Tedarik,Konya Şube,35,317,2,999
+PRD0151,Xiaomi Kamera 60,Elektronik,Xiaomi,6268.03,4135.67,XYZ Dağıtım A.Ş.,Ankara Şube,12,310,6,999
+PRD0152,Adidas T-Shirt 80,Giyim,Adidas,212.82,166.96,XYZ Dağıtım A.Ş.,Adana Şube,11,206,8,999
+PRD0153,IKEA Çarşaf 623,Ev & Yaşam,IKEA,2007.86,1210.83,ABC Tedarik Ltd.,İzmir Şube,23,101,11,999
+PRD0154,Adidas Mat 298,Spor & Outdoor,Adidas,1118.31,866.64,ABC Tedarik Ltd.,Konya Şube,22,264,14,999
+PRD0155,Garnier Şampuan 869,Kozmetik,Garnier,105.24,68.51,Kalite Tedarik,İzmir Şube,42,292,3,999
+PRD0156,Nike Elbise 160,Giyim,Nike,585.11,377.45,Kalite Tedarik,İstanbul Merkez,38,152,3,999
+PRD0157,Xiaomi Laptop 667,Elektronik,Xiaomi,8256.79,5757.95,Hızlı Tedarik,İzmir Şube,40,135,10,999
+PRD0158,Danone Kahve 656,Gıda & İçecek,Danone,52.58,41.58,Kalite Tedarik,Gaziantep Şube,22,179,3,217
+PRD0159,Mattel Araba 873,Oyuncak,Mattel,424.57,260.73,ABC Tedarik Ltd.,Konya Şube,16,205,14,999
+PRD0160,Scholastic Roman 418,Kitap & Hobi,Scholastic,64.21,44.8,Güvenilir Dağıtım,Antalya Şube,37,317,12,999
+PRD0161,Pepsi Su 847,Gıda & İçecek,Pepsi,13.18,10.39,XYZ Dağıtım A.Ş.,Konya Şube,27,453,4,178
+PRD0162,Adidas Spor Çantası 978,Spor & Outdoor,Adidas,733.26,440.39,ABC Tedarik Ltd.,Gaziantep Şube,39,428,13,999
+PRD0163,LEGO Oyun Seti 797,Oyuncak,LEGO,364.59,228.64,Güvenilir Dağıtım,İstanbul Merkez,25,147,13,999
+PRD0164,Penguin Roman 284,Kitap & Hobi,Penguin,103.78,75.82,Modern Lojistik,Bursa Şube,8,380,12,999
+PRD0165,Zara Spor Ayakkabı 928,Giyim,Zara,596.41,372.03,Hızlı Tedarik,Konya Şube,40,236,13,999
+PRD0166,Philips Sandalye 982,Ev & Yaşam,Philips,1682.12,1111.55,Hızlı Tedarik,Ankara Şube,43,240,13,999
+PRD0167,Huawei Kulaklık 107,Elektronik,Huawei,10589.38,7030.67,XYZ Dağıtım A.Ş.,Gaziantep Şube,19,110,13,999
+PRD0168,Koton Pantolon 582,Giyim,Koton,250.2,155.19,XYZ Dağıtım A.Ş.,Ankara Şube,42,349,1,999
+PRD0169,Under Armour Spor Çantası 981,Spor & Outdoor,Under Armour,838.34,623.91,Kalite Tedarik,İzmir Şube,22,351,8,999
+PRD0170,Hasbro Oyun Seti 630,Oyuncak,Hasbro,391.15,264.9,Hızlı Tedarik,Konya Şube,41,495,2,999
+PRD0171,Nike Gömlek 841,Giyim,Nike,356.06,278.31,Kalite Tedarik,Antalya Şube,42,207,10,999
+PRD0172,Fisher-Price Yapı Blokları 74,Oyuncak,Fisher-Price,481.68,324.19,Modern Lojistik,Ankara Şube,33,163,11,999
+PRD0173,Philips Çarşaf 247,Ev & Yaşam,Philips,885.67,624.71,Modern Lojistik,Ankara Şube,9,450,12,999
+PRD0174,H&M Ceket 829,Giyim,H&M,433.17,327.11,Modern Lojistik,Adana Şube,6,162,4,999
+PRD0175,Columbia Su Şişesi 410,Spor & Outdoor,Columbia,665.9,502.29,Hızlı Tedarik,Bursa Şube,42,458,1,999
+PRD0176,Pepsi Bisküvi 723,Gıda & İçecek,Pepsi,103.66,78.04,Güvenilir Dağıtım,Antalya Şube,45,305,7,246
+PRD0177,Maybelline Deodorant 323,Kozmetik,Maybelline,302.99,191.31,Modern Lojistik,Konya Şube,37,325,13,999
+PRD0178,Garnier Parfüm 137,Kozmetik,Garnier,116.54,81.54,Hızlı Tedarik,İzmir Şube,18,135,4,999
+PRD0179,Nivea Krem 188,Kozmetik,Nivea,41.62,32.89,Hızlı Tedarik,İstanbul Merkez,26,463,14,999
+PRD0180,Mavi Elbise 421,Giyim,Mavi,698.41,509.71,Güvenilir Dağıtım,İzmir Şube,47,493,2,999
+PRD0181,Adidas Gömlek 497,Giyim,Adidas,759.28,505.74,XYZ Dağıtım A.Ş.,İzmir Şube,39,394,12,999
+PRD0182,Playmobil Top 567,Oyuncak,Playmobil,166.41,128.78,ABC Tedarik Ltd.,Ankara Şube,45,485,2,999
+PRD0183,Scholastic Puzzle 664,Kitap & Hobi,Scholastic,98.47,65.65,Güvenilir Dağıtım,Adana Şube,45,162,10,999
+PRD0184,Beko Sandalye 293,Ev & Yaşam,Beko,2924.38,2170.96,Modern Lojistik,Ankara Şube,15,154,9,999
+PRD0185,Fisher-Price Puzzle 22,Oyuncak,Fisher-Price,121.01,94.84,Hızlı Tedarik,Ankara Şube,35,132,10,999
+PRD0186,Under Armour Spor Çantası 450,Spor & Outdoor,Under Armour,898.32,694.05,Güvenilir Dağıtım,İstanbul Merkez,15,411,14,999
+PRD0187,Pepsi Meyve Suyu 736,Gıda & İçecek,Pepsi,18.57,14.02,Modern Lojistik,İstanbul Merkez,8,302,5,283
+PRD0188,Vestel Masa 422,Ev & Yaşam,Vestel,716.06,546.9,XYZ Dağıtım A.Ş.,İzmir Şube,33,342,1,999
+PRD0189,Scholastic Roman 95,Kitap & Hobi,Scholastic,182.08,139.95,Modern Lojistik,Antalya Şube,30,105,6,999
+PRD0190,L'Oreal Parfüm 633,Kozmetik,L'Oreal,224.4,177.16,ABC Tedarik Ltd.,Bursa Şube,43,371,10,999
+PRD0191,LG Laptop 898,Elektronik,LG,14434.64,8926.47,Güvenilir Dağıtım,Gaziantep Şube,42,146,10,999
+PRD0192,Xiaomi Kulaklık 409,Elektronik,Xiaomi,12210.46,9620.32,Hızlı Tedarik,Bursa Şube,17,469,1,999
+PRD0193,LEGO Bebek 801,Oyuncak,LEGO,421.05,326.94,Modern Lojistik,Konya Şube,40,258,9,999
+PRD0194,LEGO Oyun Seti 194,Oyuncak,LEGO,541.74,354.45,ABC Tedarik Ltd.,Antalya Şube,26,182,11,999
+PRD0195,Apple Tablet 57,Elektronik,Apple,10192.05,7193.05,Modern Lojistik,Konya Şube,23,266,11,999
+PRD0196,Fisher-Price Bebek 17,Oyuncak,Fisher-Price,368.55,278.42,ABC Tedarik Ltd.,Bursa Şube,31,118,2,999
+PRD0197,Random House Puzzle 386,Kitap & Hobi,Random House,153.04,92.63,Modern Lojistik,Adana Şube,49,198,7,999
+PRD0198,Sony Telefon 22,Elektronik,Sony,6964.1,4759.74,Hızlı Tedarik,Antalya Şube,17,109,1,999
+PRD0199,Mattel Top 422,Oyuncak,Mattel,329.15,247.16,Güvenilir Dağıtım,Bursa Şube,46,435,10,999
+PRD0200,HarperCollins Puzzle 929,Kitap & Hobi,HarperCollins,169.8,117.92,Güvenilir Dağıtım,Konya Şube,13,158,11,999
+PRD0201,Columbia Mat 310,Spor & Outdoor,Columbia,151.72,106.52,Güvenilir Dağıtım,Ankara Şube,16,409,6,999
+PRD0202,Maybelline Parfüm 158,Kozmetik,Maybelline,32.06,24.84,Kalite Tedarik,Bursa Şube,19,102,7,999
+PRD0203,Xiaomi Laptop 726,Elektronik,Xiaomi,4114.35,3106.37,XYZ Dağıtım A.Ş.,Ankara Şube,19,248,11,999
+PRD0204,Apple Kulaklık 252,Elektronik,Apple,2307.76,1387.86,Modern Lojistik,Antalya Şube,12,329,9,999
+PRD0205,Vestel Sandalye 185,Ev & Yaşam,Vestel,2585.46,1637.3,Modern Lojistik,İzmir Şube,50,449,4,999
+PRD0206,H&M T-Shirt 396,Giyim,H&M,492.39,370.66,Kalite Tedarik,Konya Şube,9,464,14,999
+PRD0207,Columbia Şort 917,Spor & Outdoor,Columbia,351.95,215.55,Kalite Tedarik,Adana Şube,15,311,11,999
+PRD0208,Fisher-Price Top 993,Oyuncak,Fisher-Price,141.96,112.5,Güvenilir Dağıtım,İstanbul Merkez,30,201,12,999
+PRD0209,Nivea Şampuan 904,Kozmetik,Nivea,367.33,257.16,Kalite Tedarik,Konya Şube,22,329,2,999
+PRD0210,Koton Pantolon 125,Giyim,Koton,412.62,279.99,Hızlı Tedarik,Gaziantep Şube,7,124,6,999
+PRD0211,Mavi Gömlek 947,Giyim,Mavi,448.09,300.83,ABC Tedarik Ltd.,İzmir Şube,6,314,5,999
+PRD0212,Adidas Gömlek 34,Giyim,Adidas,149.55,118.57,Kalite Tedarik,Antalya Şube,14,344,2,999
+PRD0213,Danone Meyve Suyu 144,Gıda & İçecek,Danone,50.38,38.42,Kalite Tedarik,Adana Şube,15,322,7,48
+PRD0214,Coca-Cola Kahve 292,Gıda & İçecek,Coca-Cola,96.52,75.0,ABC Tedarik Ltd.,İstanbul Merkez,12,156,1,145
+PRD0215,Mattel Puzzle 79,Oyuncak,Mattel,254.2,194.76,XYZ Dağıtım A.Ş.,Bursa Şube,37,418,4,999
+PRD0216,Unilever Bisküvi 98,Gıda & İçecek,Unilever,99.17,79.02,Kalite Tedarik,Ankara Şube,37,443,6,65
+PRD0217,Sony Telefon 584,Elektronik,Sony,10292.37,7388.27,ABC Tedarik Ltd.,Antalya Şube,36,222,7,999
+PRD0218,Columbia Su Şişesi 737,Spor & Outdoor,Columbia,961.03,738.74,XYZ Dağıtım A.Ş.,İstanbul Merkez,47,489,7,999
+PRD0219,Nivea Fondöten 683,Kozmetik,Nivea,163.77,106.49,Güvenilir Dağıtım,Konya Şube,8,120,12,999
+PRD0220,Fisher-Price Araba 514,Oyuncak,Fisher-Price,452.91,345.7,ABC Tedarik Ltd.,İstanbul Merkez,23,170,12,999
+PRD0221,Puma Su Şişesi 263,Spor & Outdoor,Puma,381.48,243.19,Kalite Tedarik,Antalya Şube,31,445,5,999
+PRD0222,Random House Çizim Seti 262,Kitap & Hobi,Random House,99.41,59.94,ABC Tedarik Ltd.,Antalya Şube,48,241,9,999
+PRD0223,Coca-Cola Kuruyemiş 218,Gıda & İçecek,Coca-Cola,121.18,86.68,Modern Lojistik,Gaziantep Şube,32,426,14,267
+PRD0224,Columbia Spor Çantası 548,Spor & Outdoor,Columbia,1144.2,750.96,ABC Tedarik Ltd.,Gaziantep Şube,29,123,8,999
+PRD0225,LG Kamera 915,Elektronik,LG,9075.41,6018.39,Hızlı Tedarik,Adana Şube,35,363,12,999
+PRD0226,Philips Lamba 350,Ev & Yaşam,Philips,996.3,648.78,Kalite Tedarik,Konya Şube,41,353,11,999
+PRD0227,Samsung Laptop 360,Elektronik,Samsung,4970.56,3375.78,Güvenilir Dağıtım,Gaziantep Şube,30,273,5,999
+PRD0228,Puma Su Şişesi 628,Spor & Outdoor,Puma,311.04,186.77,Güvenilir Dağıtım,Konya Şube,45,422,6,999
+PRD0229,Danone Çikolata 259,Gıda & İçecek,Danone,44.08,29.08,Hızlı Tedarik,Ankara Şube,19,209,13,218
+PRD0230,Pepsi Bisküvi 697,Gıda & İçecek,Pepsi,13.02,10.42,ABC Tedarik Ltd.,Antalya Şube,10,184,7,181
+PRD0231,H&M Elbise 625,Giyim,H&M,781.53,513.07,Güvenilir Dağıtım,İzmir Şube,26,400,10,999
+PRD0232,Nivea Krem 553,Kozmetik,Nivea,268.31,193.32,Güvenilir Dağıtım,Antalya Şube,15,362,1,999
+PRD0233,Nestle Kahve 90,Gıda & İçecek,Nestle,26.69,18.7,XYZ Dağıtım A.Ş.,Gaziantep Şube,9,149,3,260
+PRD0234,L'Oreal Şampuan 317,Kozmetik,L'Oreal,349.76,243.42,Güvenilir Dağıtım,Adana Şube,30,303,9,999
+PRD0235,LG Televizyon 189,Elektronik,LG,8948.58,6455.19,ABC Tedarik Ltd.,Bursa Şube,5,277,6,999
+PRD0236,Puma Su Şişesi 602,Spor & Outdoor,Puma,96.63,66.72,XYZ Dağıtım A.Ş.,Bursa Şube,35,109,5,999
+PRD0237,Arçelik Sandalye 946,Ev & Yaşam,Arçelik,2905.18,1999.97,Hızlı Tedarik,Antalya Şube,9,173,9,999
+PRD0238,MAC Şampuan 430,Kozmetik,MAC,281.9,205.83,ABC Tedarik Ltd.,Ankara Şube,15,484,6,999
+PRD0239,L'Oreal Krem 178,Kozmetik,L'Oreal,238.69,152.96,Güvenilir Dağıtım,Ankara Şube,20,472,2,999
+PRD0240,Hasbro Yapı Blokları 35,Oyuncak,Hasbro,46.97,35.69,ABC Tedarik Ltd.,Ankara Şube,26,347,7,999
+PRD0241,Scholastic Çizim Seti 200,Kitap & Hobi,Scholastic,113.67,69.82,XYZ Dağıtım A.Ş.,Antalya Şube,43,351,7,999
+PRD0242,Fisher-Price Puzzle 299,Oyuncak,Fisher-Price,523.03,416.82,Hızlı Tedarik,Konya Şube,33,342,9,999
+PRD0243,Danone Çikolata 911,Gıda & İçecek,Danone,47.8,33.75,ABC Tedarik Ltd.,Adana Şube,26,426,6,177
+PRD0244,Maybelline Parfüm 973,Kozmetik,Maybelline,274.21,166.31,Güvenilir Dağıtım,İstanbul Merkez,26,421,1,999
+PRD0245,Nike Elbise 638,Giyim,Nike,467.3,359.24,XYZ Dağıtım A.Ş.,Gaziantep Şube,8,116,14,999
+PRD0246,Huawei Telefon 936,Elektronik,Huawei,12569.05,8330.51,Güvenilir Dağıtım,Gaziantep Şube,36,219,3,999
+PRD0247,Unilever Su 858,Gıda & İçecek,Unilever,113.36,71.38,ABC Tedarik Ltd.,Gaziantep Şube,7,219,8,360
+PRD0248,Random House Çizim Seti 617,Kitap & Hobi,Random House,101.98,73.53,Modern Lojistik,Gaziantep Şube,19,480,11,999
+PRD0249,Random House Puzzle 231,Kitap & Hobi,Random House,99.67,78.61,Kalite Tedarik,İzmir Şube,5,115,9,999
+PRD0250,Scholastic Bilim Kitabı 703,Kitap & Hobi,Scholastic,19.75,14.81,ABC Tedarik Ltd.,Ankara Şube,8,458,10,999
+PRD0251,Under Armour Spor Çantası 896,Spor & Outdoor,Under Armour,691.9,464.19,XYZ Dağıtım A.Ş.,Gaziantep Şube,36,119,10,999
+PRD0252,MAC Parfüm 491,Kozmetik,MAC,349.85,266.01,Güvenilir Dağıtım,Adana Şube,24,191,1,999
+PRD0253,Huawei Tablet 939,Elektronik,Huawei,7893.61,5999.1,ABC Tedarik Ltd.,İstanbul Merkez,44,424,11,999
+PRD0254,Nivea Deodorant 831,Kozmetik,Nivea,226.54,140.66,Modern Lojistik,Gaziantep Şube,23,269,12,999
+PRD0255,L'Oreal Krem 652,Kozmetik,L'Oreal,235.44,169.16,ABC Tedarik Ltd.,Antalya Şube,43,490,3,999
+PRD0256,Hasbro Yapı Blokları 104,Oyuncak,Hasbro,536.65,404.03,Modern Lojistik,İstanbul Merkez,7,375,3,999
+PRD0257,Scholastic Müzik Aleti 380,Kitap & Hobi,Scholastic,116.77,78.63,Güvenilir Dağıtım,Ankara Şube,21,455,14,999
+PRD0258,Danone Bisküvi 23,Gıda & İçecek,Danone,34.07,20.65,Hızlı Tedarik,Konya Şube,14,401,10,152
+PRD0259,HarperCollins Müzik Aleti 558,Kitap & Hobi,HarperCollins,109.08,83.83,Güvenilir Dağıtım,Gaziantep Şube,47,197,14,999
+PRD0260,Pepsi Çikolata 528,Gıda & İçecek,Pepsi,14.19,9.38,Hızlı Tedarik,İzmir Şube,46,323,5,77
+PRD0261,IKEA Yastık 485,Ev & Yaşam,IKEA,1846.66,1286.42,Güvenilir Dağıtım,Konya Şube,35,308,4,999
+PRD0262,Nestle Meyve Suyu 655,Gıda & İçecek,Nestle,119.09,82.71,XYZ Dağıtım A.Ş.,Antalya Şube,33,212,13,208
+PRD0263,Nestle Çikolata 506,Gıda & İçecek,Nestle,57.65,41.36,Güvenilir Dağıtım,İstanbul Merkez,22,129,11,205
+PRD0264,Adidas Pantolon 484,Giyim,Adidas,268.67,190.47,Hızlı Tedarik,Ankara Şube,9,176,3,999
+PRD0265,Garnier Şampuan 698,Kozmetik,Garnier,310.57,228.55,Modern Lojistik,Antalya Şube,11,264,3,999
+PRD0266,Scholastic Bilim Kitabı 306,Kitap & Hobi,Scholastic,139.9,97.59,Hızlı Tedarik,Konya Şube,30,182,6,999
+PRD0267,Maybelline Deodorant 946,Kozmetik,Maybelline,368.15,242.91,XYZ Dağıtım A.Ş.,Gaziantep Şube,43,297,7,999
+PRD0268,Puma Mat 106,Spor & Outdoor,Puma,275.19,215.02,Kalite Tedarik,Konya Şube,31,110,9,999
+PRD0269,Adidas Spor Çantası 688,Spor & Outdoor,Adidas,710.9,462.0,Kalite Tedarik,Gaziantep Şube,15,212,9,999
+PRD0270,Adidas Pantolon 647,Giyim,Adidas,230.75,172.48,Kalite Tedarik,Antalya Şube,22,304,10,999
+PRD0271,Apple Telefon 735,Elektronik,Apple,14815.38,9874.66,Güvenilir Dağıtım,Konya Şube,22,142,2,999
+PRD0272,Hasbro Bebek 996,Oyuncak,Hasbro,33.47,22.43,Kalite Tedarik,Adana Şube,49,438,6,999
+PRD0273,Adidas Mat 532,Spor & Outdoor,Adidas,1053.42,739.28,ABC Tedarik Ltd.,Adana Şube,39,307,4,999
+PRD0274,Playmobil Bebek 485,Oyuncak,Playmobil,344.49,226.33,Hızlı Tedarik,Antalya Şube,32,454,5,999
+PRD0275,Nivea Krem 19,Kozmetik,Nivea,165.74,128.23,ABC Tedarik Ltd.,Ankara Şube,12,464,8,999
+PRD0276,Apple Kamera 899,Elektronik,Apple,13848.22,9709.11,Güvenilir Dağıtım,Antalya Şube,18,150,8,999
+PRD0277,Nestle Su 40,Gıda & İçecek,Nestle,20.16,14.03,Modern Lojistik,Bursa Şube,44,242,10,201
+PRD0278,Sony Telefon 314,Elektronik,Sony,1871.62,1173.35,Hızlı Tedarik,Bursa Şube,46,206,12,999
+PRD0279,Xiaomi Kamera 461,Elektronik,Xiaomi,9310.44,6560.86,Güvenilir Dağıtım,Antalya Şube,39,432,6,999
+PRD0280,L'Oreal Parfüm 734,Kozmetik,L'Oreal,339.24,254.42,Hızlı Tedarik,Bursa Şube,20,372,11,999
+PRD0281,Nestle Kuruyemiş 29,Gıda & İçecek,Nestle,27.75,18.07,Kalite Tedarik,Gaziantep Şube,17,221,7,315
+PRD0282,HarperCollins Çizim Seti 628,Kitap & Hobi,HarperCollins,20.74,15.45,Güvenilir Dağıtım,Antalya Şube,49,407,8,999
+PRD0283,Garnier Parfüm 150,Kozmetik,Garnier,77.09,50.9,Güvenilir Dağıtım,Antalya Şube,26,382,4,999
+PRD0284,Bosch Masa 646,Ev & Yaşam,Bosch,2350.17,1876.58,ABC Tedarik Ltd.,Antalya Şube,25,208,10,999
+PRD0285,Under Armour Şort 306,Spor & Outdoor,Under Armour,252.55,161.87,Güvenilir Dağıtım,İstanbul Merkez,40,396,5,999
+PRD0286,Bosch Çarşaf 84,Ev & Yaşam,Bosch,852.74,592.71,Güvenilir Dağıtım,Gaziantep Şube,49,427,5,999
+PRD0287,Bosch Sandalye 719,Ev & Yaşam,Bosch,786.73,544.66,XYZ Dağıtım A.Ş.,Adana Şube,8,464,5,999
+PRD0288,Zara T-Shirt 890,Giyim,Zara,684.86,449.04,ABC Tedarik Ltd.,Ankara Şube,8,308,1,999
+PRD0289,Adidas Ceket 957,Giyim,Adidas,741.72,567.86,XYZ Dağıtım A.Ş.,Antalya Şube,28,188,4,999
+PRD0290,Sony Televizyon 886,Elektronik,Sony,8663.01,6365.1,Modern Lojistik,Konya Şube,32,311,6,999
+PRD0291,Huawei Televizyon 129,Elektronik,Huawei,12988.05,9675.4,ABC Tedarik Ltd.,Konya Şube,47,495,9,999
+PRD0292,Nike T-Shirt 114,Giyim,Nike,433.34,302.64,Hızlı Tedarik,İzmir Şube,30,353,5,999
+PRD0293,HarperCollins Çizim Seti 908,Kitap & Hobi,HarperCollins,134.9,92.96,Modern Lojistik,Adana Şube,38,428,11,999
+PRD0294,Sony Televizyon 28,Elektronik,Sony,1027.2,647.94,Kalite Tedarik,Bursa Şube,28,305,7,999
+PRD0295,Bosch Lamba 131,Ev & Yaşam,Bosch,1723.14,1116.3,Kalite Tedarik,Antalya Şube,22,470,9,999
+PRD0296,Columbia Su Şişesi 226,Spor & Outdoor,Columbia,804.8,586.6,Kalite Tedarik,İstanbul Merkez,46,363,2,999
+PRD0297,HarperCollins Bilim Kitabı 34,Kitap & Hobi,HarperCollins,176.55,126.17,Modern Lojistik,Ankara Şube,16,488,1,999
+PRD0298,Hasbro Araba 106,Oyuncak,Hasbro,503.7,344.53,Kalite Tedarik,Ankara Şube,41,374,6,999
+PRD0299,Huawei Laptop 20,Elektronik,Huawei,7366.34,4715.86,Kalite Tedarik,Bursa Şube,11,264,11,999
+PRD0300,Hasbro Oyun Seti 105,Oyuncak,Hasbro,97.2,64.88,Hızlı Tedarik,Antalya Şube,32,128,1,999
+PRD0301,Danone Meyve Suyu 130,Gıda & İçecek,Danone,45.96,31.28,ABC Tedarik Ltd.,Adana Şube,19,187,8,152
+PRD0302,Playmobil Top 619,Oyuncak,Playmobil,79.51,61.15,Güvenilir Dağıtım,Bursa Şube,29,220,2,999
+PRD0303,Pepsi Bisküvi 316,Gıda & İçecek,Pepsi,77.32,48.18,ABC Tedarik Ltd.,Adana Şube,15,243,11,119
+PRD0304,Sony Laptop 607,Elektronik,Sony,712.91,499.74,Kalite Tedarik,Adana Şube,28,338,13,999
+PRD0305,Penguin Bilim Kitabı 547,Kitap & Hobi,Penguin,51.75,34.12,ABC Tedarik Ltd.,İstanbul Merkez,43,389,2,999
+PRD0306,Huawei Tablet 5,Elektronik,Huawei,12190.62,8768.92,Güvenilir Dağıtım,Konya Şube,8,249,5,999
+PRD0307,Adidas Ceket 924,Giyim,Adidas,581.62,435.95,ABC Tedarik Ltd.,Adana Şube,44,389,13,999
+PRD0308,Mavi Spor Ayakkabı 835,Giyim,Mavi,636.21,505.32,Güvenilir Dağıtım,Konya Şube,33,338,12,999
+PRD0309,Huawei Telefon 139,Elektronik,Huawei,12064.66,8710.81,Güvenilir Dağıtım,Antalya Şube,25,275,7,999
+PRD0310,Scholastic Bilim Kitabı 889,Kitap & Hobi,Scholastic,101.63,79.82,XYZ Dağıtım A.Ş.,Konya Şube,11,400,3,999
+PRD0311,LG Televizyon 144,Elektronik,LG,4461.13,3557.68,Modern Lojistik,Ankara Şube,13,235,4,999
+PRD0312,L'Oreal Parfüm 259,Kozmetik,L'Oreal,396.52,273.39,Kalite Tedarik,Bursa Şube,7,225,12,999
+PRD0313,Nike Ceket 87,Giyim,Nike,669.02,467.7,Modern Lojistik,Ankara Şube,24,208,3,999
+PRD0314,HarperCollins Roman 947,Kitap & Hobi,HarperCollins,69.68,46.86,Güvenilir Dağıtım,İstanbul Merkez,10,233,14,999
+PRD0315,Nike Spor Çantası 267,Spor & Outdoor,Nike,126.48,91.95,Modern Lojistik,Adana Şube,40,367,11,999
+PRD0316,Apple Televizyon 329,Elektronik,Apple,8905.42,6154.51,Hızlı Tedarik,Konya Şube,21,316,11,999
+PRD0317,Adidas Spor Çantası 898,Spor & Outdoor,Adidas,1035.56,806.37,XYZ Dağıtım A.Ş.,Adana Şube,45,187,9,999
+PRD0318,Hasbro Oyun Seti 761,Oyuncak,Hasbro,422.98,303.75,ABC Tedarik Ltd.,İstanbul Merkez,14,365,12,999
+PRD0319,Danone Meyve Suyu 901,Gıda & İçecek,Danone,51.8,35.16,ABC Tedarik Ltd.,Gaziantep Şube,25,172,14,62
+PRD0320,Random House Müzik Aleti 182,Kitap & Hobi,Random House,193.42,136.2,Modern Lojistik,Gaziantep Şube,16,270,3,999
+PRD0321,Arçelik Yastık 904,Ev & Yaşam,Arçelik,2106.41,1297.5,Güvenilir Dağıtım,Antalya Şube,25,492,11,999
+PRD0322,Maybelline Krem 222,Kozmetik,Maybelline,139.93,104.8,Kalite Tedarik,Antalya Şube,13,236,11,999
+PRD0323,Philips Masa 254,Ev & Yaşam,Philips,1282.16,907.33,XYZ Dağıtım A.Ş.,Ankara Şube,21,155,3,999
+PRD0324,Nestle Kuruyemiş 757,Gıda & İçecek,Nestle,95.89,59.63,Güvenilir Dağıtım,Adana Şube,31,353,8,224
+PRD0325,Maybelline Fondöten 845,Kozmetik,Maybelline,88.51,59.05,ABC Tedarik Ltd.,Bursa Şube,23,237,6,999
+PRD0326,Scholastic Puzzle 937,Kitap & Hobi,Scholastic,64.9,50.32,Modern Lojistik,Ankara Şube,8,203,9,999
+PRD0327,LEGO Yapı Blokları 965,Oyuncak,LEGO,301.53,214.87,Kalite Tedarik,Gaziantep Şube,46,426,11,999
+PRD0328,Adidas Elbise 136,Giyim,Adidas,90.05,54.08,Güvenilir Dağıtım,Antalya Şube,18,294,12,999
+PRD0329,Penguin Puzzle 429,Kitap & Hobi,Penguin,55.93,39.94,Güvenilir Dağıtım,İzmir Şube,25,101,10,999
+PRD0330,Maybelline Parfüm 371,Kozmetik,Maybelline,352.55,254.92,XYZ Dağıtım A.Ş.,Gaziantep Şube,16,118,10,999
+PRD0331,Columbia Koşu Ayakkabısı 200,Spor & Outdoor,Columbia,604.39,469.24,Kalite Tedarik,Bursa Şube,17,311,10,999
+PRD0332,Hasbro Oyun Seti 879,Oyuncak,Hasbro,183.04,140.31,Kalite Tedarik,Bursa Şube,15,200,6,999
+PRD0333,Scholastic Çizim Seti 236,Kitap & Hobi,Scholastic,113.96,82.92,Modern Lojistik,Konya Şube,36,256,13,999
+PRD0334,Huawei Kamera 982,Elektronik,Huawei,7069.77,4506.18,Hızlı Tedarik,Adana Şube,44,292,10,999
+PRD0335,Mavi Elbise 851,Giyim,Mavi,440.12,340.32,Modern Lojistik,Ankara Şube,44,394,11,999
+PRD0336,Pepsi Çikolata 520,Gıda & İçecek,Pepsi,103.65,74.89,Kalite Tedarik,Gaziantep Şube,18,239,5,310
+PRD0337,Adidas Ceket 485,Giyim,Adidas,308.45,227.26,Güvenilir Dağıtım,Gaziantep Şube,39,227,2,999
+PRD0338,L'Oreal Fondöten 540,Kozmetik,L'Oreal,72.16,57.46,ABC Tedarik Ltd.,Antalya Şube,44,105,14,999
+PRD0339,Apple Televizyon 705,Elektronik,Apple,6768.77,4349.38,Hızlı Tedarik,İzmir Şube,19,393,11,999
+PRD0340,LG Telefon 867,Elektronik,LG,3610.94,2818.86,Modern Lojistik,Konya Şube,6,500,5,999
+PRD0341,Danone Çikolata 604,Gıda & İçecek,Danone,73.57,46.64,Modern Lojistik,Ankara Şube,7,242,6,178
+PRD0342,Danone Kuruyemiş 231,Gıda & İçecek,Danone,137.14,91.11,Hızlı Tedarik,Adana Şube,28,354,2,99
+PRD0343,L'Oreal Şampuan 309,Kozmetik,L'Oreal,273.41,178.84,Modern Lojistik,Gaziantep Şube,27,472,5,999
+PRD0344,Vestel Yastık 384,Ev & Yaşam,Vestel,740.57,548.59,XYZ Dağıtım A.Ş.,Gaziantep Şube,18,210,3,999
+PRD0345,Pepsi Bisküvi 592,Gıda & İçecek,Pepsi,39.93,25.91,Hızlı Tedarik,İstanbul Merkez,14,403,11,62
+PRD0346,Nike Elbise 787,Giyim,Nike,85.57,63.07,Güvenilir Dağıtım,Gaziantep Şube,20,376,7,999
+PRD0347,Playmobil Oyun Seti 188,Oyuncak,Playmobil,314.08,199.08,ABC Tedarik Ltd.,İstanbul Merkez,48,251,5,999
+PRD0348,Xiaomi Telefon 428,Elektronik,Xiaomi,5631.34,4222.13,Hızlı Tedarik,Antalya Şube,40,434,8,999
+PRD0349,Fisher-Price Araba 634,Oyuncak,Fisher-Price,366.42,260.09,Güvenilir Dağıtım,Adana Şube,20,192,5,999
+PRD0350,Zara Ceket 967,Giyim,Zara,775.89,494.6,Güvenilir Dağıtım,Antalya Şube,45,474,12,999
+PRD0351,Beko Yastık 871,Ev & Yaşam,Beko,2301.47,1823.99,Kalite Tedarik,İzmir Şube,6,452,6,999
+PRD0352,Puma Mat 760,Spor & Outdoor,Puma,1154.89,812.47,ABC Tedarik Ltd.,Bursa Şube,40,179,1,999
+PRD0353,Vestel Masa 650,Ev & Yaşam,Vestel,1838.5,1280.3,XYZ Dağıtım A.Ş.,İzmir Şube,23,221,6,999
+PRD0354,Xiaomi Kulaklık 978,Elektronik,Xiaomi,2350.48,1600.89,Modern Lojistik,Adana Şube,30,402,9,999
+PRD0355,L'Oreal Şampuan 760,Kozmetik,L'Oreal,301.58,225.33,Kalite Tedarik,Antalya Şube,37,414,8,999
+PRD0356,Penguin Bilim Kitabı 648,Kitap & Hobi,Penguin,133.71,82.42,XYZ Dağıtım A.Ş.,Adana Şube,19,253,4,999
+PRD0357,Mavi T-Shirt 600,Giyim,Mavi,287.72,180.88,XYZ Dağıtım A.Ş.,Konya Şube,32,216,10,999
+PRD0358,Sony Kulaklık 264,Elektronik,Sony,10623.98,8469.06,Güvenilir Dağıtım,Bursa Şube,18,402,11,999
+PRD0359,Huawei Televizyon 700,Elektronik,Huawei,10458.53,7751.05,Güvenilir Dağıtım,Gaziantep Şube,17,196,5,999
+PRD0360,Bosch Yastık 307,Ev & Yaşam,Bosch,1312.67,993.78,Hızlı Tedarik,İstanbul Merkez,22,222,3,999
+PRD0361,Xiaomi Laptop 268,Elektronik,Xiaomi,1720.61,1042.52,ABC Tedarik Ltd.,İzmir Şube,18,303,5,999
+PRD0362,Adidas T-Shirt 154,Giyim,Adidas,191.72,135.07,ABC Tedarik Ltd.,İzmir Şube,27,490,6,999
+PRD0363,Koton Spor Ayakkabı 405,Giyim,Koton,632.05,463.03,XYZ Dağıtım A.Ş.,İzmir Şube,9,133,9,999
+PRD0364,Mavi Gömlek 98,Giyim,Mavi,675.67,531.39,Kalite Tedarik,Gaziantep Şube,27,281,8,999
+PRD0365,L'Oreal Deodorant 800,Kozmetik,L'Oreal,140.38,90.47,Kalite Tedarik,Antalya Şube,40,456,5,999
+PRD0366,Fisher-Price Top 898,Oyuncak,Fisher-Price,349.53,268.81,Modern Lojistik,Ankara Şube,21,166,11,999
+PRD0367,LG Telefon 129,Elektronik,LG,728.38,482.77,Güvenilir Dağıtım,Bursa Şube,21,400,14,999
+PRD0368,Mavi Gömlek 503,Giyim,Mavi,790.88,626.91,Güvenilir Dağıtım,Antalya Şube,8,253,4,999
+PRD0369,Coca-Cola Meyve Suyu 436,Gıda & İçecek,Coca-Cola,69.53,46.08,XYZ Dağıtım A.Ş.,Adana Şube,26,311,10,33
+PRD0370,Nike Koşu Ayakkabısı 737,Spor & Outdoor,Nike,97.73,67.84,Güvenilir Dağıtım,Gaziantep Şube,45,351,4,999
+PRD0371,Nike Pantolon 152,Giyim,Nike,390.19,279.01,ABC Tedarik Ltd.,Bursa Şube,32,340,11,999
+PRD0372,Samsung Tablet 261,Elektronik,Samsung,9287.32,7003.94,XYZ Dağıtım A.Ş.,İstanbul Merkez,22,478,14,999
+PRD0373,Koton Gömlek 272,Giyim,Koton,323.04,197.71,Güvenilir Dağıtım,Adana Şube,47,154,12,999
+PRD0374,Maybelline Ruj 630,Kozmetik,Maybelline,57.01,44.93,Modern Lojistik,Antalya Şube,44,463,11,999
+PRD0375,Nike Spor Çantası 15,Spor & Outdoor,Nike,388.11,283.13,Güvenilir Dağıtım,Adana Şube,48,359,13,999
+PRD0376,Fisher-Price Oyun Seti 851,Oyuncak,Fisher-Price,31.64,22.51,Modern Lojistik,Adana Şube,31,172,3,999
+PRD0377,Zara Gömlek 621,Giyim,Zara,645.07,439.16,ABC Tedarik Ltd.,İstanbul Merkez,26,384,2,999
+PRD0378,Danone Kuruyemiş 918,Gıda & İçecek,Danone,78.11,48.85,Güvenilir Dağıtım,Adana Şube,44,347,10,97
+PRD0379,Pepsi Kahve 746,Gıda & İçecek,Pepsi,89.14,62.39,ABC Tedarik Ltd.,Konya Şube,27,392,13,326
+PRD0380,Vestel Yastık 145,Ev & Yaşam,Vestel,1316.25,819.75,Güvenilir Dağıtım,İzmir Şube,46,172,7,999
+PRD0381,Sony Telefon 625,Elektronik,Sony,14711.16,10142.71,Kalite Tedarik,Konya Şube,20,447,3,999
+PRD0382,Pepsi Su 94,Gıda & İçecek,Pepsi,82.58,59.76,Modern Lojistik,Bursa Şube,7,400,3,30
+PRD0383,H&M Pantolon 461,Giyim,H&M,88.94,66.03,Modern Lojistik,İzmir Şube,18,475,10,999
+PRD0384,Hasbro Araba 968,Oyuncak,Hasbro,540.88,383.56,Modern Lojistik,Gaziantep Şube,5,398,14,999
+PRD0385,Garnier Fondöten 934,Kozmetik,Garnier,273.05,167.79,Hızlı Tedarik,Gaziantep Şube,16,103,12,999
+PRD0386,Bosch Sandalye 97,Ev & Yaşam,Bosch,2932.79,2036.08,Hızlı Tedarik,Bursa Şube,42,194,14,999
+PRD0387,Under Armour Su Şişesi 524,Spor & Outdoor,Under Armour,424.42,334.3,Güvenilir Dağıtım,Ankara Şube,20,379,3,999
+PRD0388,Adidas Elbise 694,Giyim,Adidas,116.85,71.38,Kalite Tedarik,Gaziantep Şube,16,351,9,999
+PRD0389,Huawei Kamera 231,Elektronik,Huawei,11310.69,8419.29,Hızlı Tedarik,İstanbul Merkez,14,124,8,999
+PRD0390,LG Telefon 59,Elektronik,LG,10084.35,7092.49,XYZ Dağıtım A.Ş.,İzmir Şube,46,421,13,999
+PRD0391,Fisher-Price Bebek 448,Oyuncak,Fisher-Price,452.99,351.17,XYZ Dağıtım A.Ş.,İstanbul Merkez,18,360,7,999
+PRD0392,Penguin Roman 900,Kitap & Hobi,Penguin,133.6,106.73,Kalite Tedarik,Antalya Şube,17,127,7,999
+PRD0393,Arçelik Çarşaf 315,Ev & Yaşam,Arçelik,2533.68,1655.68,Hızlı Tedarik,İzmir Şube,16,293,10,999
+PRD0394,IKEA Halı 479,Ev & Yaşam,IKEA,156.99,105.28,Kalite Tedarik,İzmir Şube,18,267,1,999
+PRD0395,Nestle Çikolata 454,Gıda & İçecek,Nestle,64.28,43.26,XYZ Dağıtım A.Ş.,Gaziantep Şube,31,447,12,162
+PRD0396,Maybelline Fondöten 370,Kozmetik,Maybelline,110.56,84.19,Güvenilir Dağıtım,İstanbul Merkez,12,450,14,999
+PRD0397,MAC Ruj 961,Kozmetik,MAC,149.66,100.97,Modern Lojistik,Konya Şube,28,347,7,999
+PRD0398,Random House Puzzle 780,Kitap & Hobi,Random House,43.27,28.15,Hızlı Tedarik,Bursa Şube,24,498,5,999
+PRD0399,Huawei Kamera 479,Elektronik,Huawei,6273.55,4943.36,ABC Tedarik Ltd.,Bursa Şube,9,402,3,999
+PRD0400,Arçelik Masa 627,Ev & Yaşam,Arçelik,1995.64,1357.57,ABC Tedarik Ltd.,İzmir Şube,23,278,12,999
+PRD0401,Playmobil Yapı Blokları 684,Oyuncak,Playmobil,38.94,30.65,Hızlı Tedarik,Bursa Şube,20,306,11,999
+PRD0402,Danone Su 736,Gıda & İçecek,Danone,86.13,53.25,Güvenilir Dağıtım,İzmir Şube,13,361,6,86
+PRD0403,Under Armour Mat 501,Spor & Outdoor,Under Armour,590.75,363.29,Modern Lojistik,Antalya Şube,50,303,11,999
+PRD0404,HarperCollins Roman 494,Kitap & Hobi,HarperCollins,134.94,95.95,Güvenilir Dağıtım,Adana Şube,23,400,5,999
+PRD0405,Maybelline Deodorant 840,Kozmetik,Maybelline,311.62,211.87,Modern Lojistik,İstanbul Merkez,10,240,10,999
+PRD0406,Nestle Meyve Suyu 590,Gıda & İçecek,Nestle,99.3,68.91,Kalite Tedarik,Ankara Şube,39,369,11,49
+PRD0407,L'Oreal Ruj 282,Kozmetik,L'Oreal,264.51,178.71,Hızlı Tedarik,İzmir Şube,34,428,2,999
+PRD0408,Maybelline Deodorant 168,Kozmetik,Maybelline,82.36,65.52,Kalite Tedarik,Adana Şube,37,326,6,999
+PRD0409,Huawei Tablet 197,Elektronik,Huawei,5756.08,3930.52,Hızlı Tedarik,Antalya Şube,40,201,7,999
+PRD0410,Apple Telefon 806,Elektronik,Apple,10031.39,7488.67,Hızlı Tedarik,Ankara Şube,40,485,13,999
+PRD0411,Penguin Çizim Seti 493,Kitap & Hobi,Penguin,72.67,44.13,ABC Tedarik Ltd.,İstanbul Merkez,10,214,8,999
+PRD0412,Columbia Su Şişesi 549,Spor & Outdoor,Columbia,768.94,478.88,Modern Lojistik,İstanbul Merkez,47,405,13,999
+PRD0413,LEGO Bebek 774,Oyuncak,LEGO,122.05,78.49,ABC Tedarik Ltd.,İstanbul Merkez,41,279,8,999
+PRD0414,Zara Elbise 779,Giyim,Zara,184.29,113.46,Güvenilir Dağıtım,Adana Şube,49,274,1,999
+PRD0415,Columbia Koşu Ayakkabısı 207,Spor & Outdoor,Columbia,458.23,317.02,ABC Tedarik Ltd.,Antalya Şube,14,166,5,999
+PRD0416,Bosch Çarşaf 467,Ev & Yaşam,Bosch,931.16,564.91,Modern Lojistik,Ankara Şube,35,495,13,999
+PRD0417,Hasbro Oyun Seti 818,Oyuncak,Hasbro,432.12,304.45,Kalite Tedarik,Antalya Şube,21,471,11,999
+PRD0418,Nike Koşu Ayakkabısı 556,Spor & Outdoor,Nike,795.61,613.18,XYZ Dağıtım A.Ş.,Bursa Şube,17,204,14,999
+PRD0419,Garnier Deodorant 158,Kozmetik,Garnier,36.92,24.9,Modern Lojistik,İstanbul Merkez,16,141,10,999
+PRD0420,Pepsi Bisküvi 473,Gıda & İçecek,Pepsi,142.22,113.06,XYZ Dağıtım A.Ş.,Ankara Şube,41,156,13,126
+PRD0421,Fisher-Price Yapı Blokları 749,Oyuncak,Fisher-Price,505.49,334.31,ABC Tedarik Ltd.,Ankara Şube,22,321,12,999
+PRD0422,Fisher-Price Bebek 938,Oyuncak,Fisher-Price,538.26,422.94,ABC Tedarik Ltd.,Ankara Şube,36,216,9,999
+PRD0423,Under Armour Spor Çantası 929,Spor & Outdoor,Under Armour,852.51,569.44,Hızlı Tedarik,İzmir Şube,49,111,10,999
+PRD0424,Nike Spor Ayakkabı 389,Giyim,Nike,112.73,79.47,Modern Lojistik,İzmir Şube,27,348,6,999
+PRD0425,Xiaomi Tablet 359,Elektronik,Xiaomi,11974.63,7659.86,Modern Lojistik,Ankara Şube,33,222,11,999
+PRD0426,Apple Laptop 891,Elektronik,Apple,10994.34,7455.16,Hızlı Tedarik,İzmir Şube,20,236,5,999
+PRD0427,HarperCollins Müzik Aleti 261,Kitap & Hobi,HarperCollins,79.09,48.98,Hızlı Tedarik,Konya Şube,25,310,1,999
+PRD0428,Koton T-Shirt 787,Giyim,Koton,751.61,572.37,Hızlı Tedarik,Bursa Şube,34,434,1,999
+PRD0429,Playmobil Bebek 782,Oyuncak,Playmobil,389.26,249.03,Kalite Tedarik,Adana Şube,40,112,5,999
+PRD0430,Huawei Kamera 463,Elektronik,Huawei,11014.21,6616.1,XYZ Dağıtım A.Ş.,İstanbul Merkez,7,443,2,999
+PRD0431,Scholastic Bilim Kitabı 9,Kitap & Hobi,Scholastic,145.23,104.16,ABC Tedarik Ltd.,İstanbul Merkez,24,240,11,999
+PRD0432,Huawei Tablet 514,Elektronik,Huawei,8734.27,6154.03,ABC Tedarik Ltd.,Antalya Şube,47,365,14,999
+PRD0433,Nike Spor Çantası 719,Spor & Outdoor,Nike,228.09,180.92,Modern Lojistik,Antalya Şube,12,359,9,999
+PRD0434,H&M Ceket 244,Giyim,H&M,592.43,391.61,Modern Lojistik,Adana Şube,9,358,7,999
+PRD0435,Coca-Cola Kuruyemiş 208,Gıda & İçecek,Coca-Cola,136.23,104.46,ABC Tedarik Ltd.,Konya Şube,31,344,3,214
+PRD0436,Random House Puzzle 49,Kitap & Hobi,Random House,140.54,98.97,Kalite Tedarik,Ankara Şube,19,469,7,999
+PRD0437,Nivea Deodorant 5,Kozmetik,Nivea,180.77,139.61,XYZ Dağıtım A.Ş.,Ankara Şube,48,196,7,999
+PRD0438,Adidas Su Şişesi 949,Spor & Outdoor,Adidas,289.8,226.05,Güvenilir Dağıtım,İzmir Şube,46,175,6,999
+PRD0439,Hasbro Oyun Seti 162,Oyuncak,Hasbro,531.69,411.19,ABC Tedarik Ltd.,İzmir Şube,33,207,14,999
+PRD0440,LEGO Bebek 81,Oyuncak,LEGO,546.3,387.26,Güvenilir Dağıtım,İstanbul Merkez,17,336,10,999
+PRD0441,Bosch Lamba 548,Ev & Yaşam,Bosch,2740.14,2090.17,Kalite Tedarik,Bursa Şube,40,376,14,999
+PRD0442,Adidas Şort 901,Spor & Outdoor,Adidas,1122.21,763.05,Modern Lojistik,İzmir Şube,50,223,9,999
+PRD0443,Huawei Telefon 624,Elektronik,Huawei,6816.46,4467.11,Modern Lojistik,Antalya Şube,46,185,3,999
+PRD0444,Maybelline Ruj 225,Kozmetik,Maybelline,277.07,207.84,XYZ Dağıtım A.Ş.,Antalya Şube,47,303,9,999
+PRD0445,Hasbro Yapı Blokları 837,Oyuncak,Hasbro,460.71,306.24,ABC Tedarik Ltd.,Adana Şube,14,401,7,999
+PRD0446,Sony Telefon 465,Elektronik,Sony,3462.88,2746.77,XYZ Dağıtım A.Ş.,Antalya Şube,36,371,3,999
+PRD0447,Nestle Bisküvi 640,Gıda & İçecek,Nestle,67.55,44.97,ABC Tedarik Ltd.,Adana Şube,39,270,11,167
+PRD0448,Apple Laptop 476,Elektronik,Apple,14596.32,8959.05,Modern Lojistik,İzmir Şube,8,294,4,999
+PRD0449,Penguin Bilim Kitabı 866,Kitap & Hobi,Penguin,27.15,20.44,Modern Lojistik,Antalya Şube,29,203,10,999
+PRD0450,Zara T-Shirt 39,Giyim,Zara,433.77,263.45,Hızlı Tedarik,Bursa Şube,31,419,14,999
+PRD0451,Koton Spor Ayakkabı 670,Giyim,Koton,617.92,411.21,Hızlı Tedarik,İstanbul Merkez,12,215,1,999
+PRD0452,Scholastic Müzik Aleti 454,Kitap & Hobi,Scholastic,116.39,86.86,ABC Tedarik Ltd.,İstanbul Merkez,14,228,9,999
+PRD0453,Sony Televizyon 729,Elektronik,Sony,5258.6,3946.99,ABC Tedarik Ltd.,İstanbul Merkez,15,484,3,999
+PRD0454,Garnier Fondöten 898,Kozmetik,Garnier,360.0,271.24,Güvenilir Dağıtım,Adana Şube,37,476,13,999
+PRD0455,Nivea Ruj 238,Kozmetik,Nivea,88.28,59.64,Hızlı Tedarik,Konya Şube,43,280,3,999
+PRD0456,IKEA Yastık 930,Ev & Yaşam,IKEA,2112.94,1482.05,XYZ Dağıtım A.Ş.,İstanbul Merkez,15,355,10,999
+PRD0457,Arçelik Halı 931,Ev & Yaşam,Arçelik,2905.51,2256.89,Kalite Tedarik,Konya Şube,34,116,9,999
+PRD0458,Philips Lamba 257,Ev & Yaşam,Philips,272.57,191.84,ABC Tedarik Ltd.,Konya Şube,44,332,4,999
+PRD0459,Fisher-Price Bebek 778,Oyuncak,Fisher-Price,59.74,46.55,XYZ Dağıtım A.Ş.,Konya Şube,14,188,3,999
+PRD0460,MAC Krem 334,Kozmetik,MAC,352.53,215.92,Kalite Tedarik,Adana Şube,13,210,13,999
+PRD0461,Garnier Deodorant 58,Kozmetik,Garnier,394.1,237.31,Kalite Tedarik,Gaziantep Şube,29,210,12,999
+PRD0462,Huawei Laptop 727,Elektronik,Huawei,4350.11,3346.24,Kalite Tedarik,Bursa Şube,50,121,14,999
+PRD0463,Unilever Su 288,Gıda & İçecek,Unilever,105.37,68.23,Hızlı Tedarik,İzmir Şube,16,282,8,231
+PRD0464,Scholastic Puzzle 17,Kitap & Hobi,Scholastic,71.96,47.32,XYZ Dağıtım A.Ş.,Antalya Şube,37,466,1,999
+PRD0465,Maybelline Şampuan 909,Kozmetik,Maybelline,28.24,19.77,Hızlı Tedarik,Adana Şube,27,126,8,999
+PRD0466,IKEA Masa 386,Ev & Yaşam,IKEA,688.56,495.18,ABC Tedarik Ltd.,İstanbul Merkez,30,133,10,999
+PRD0467,Adidas T-Shirt 16,Giyim,Adidas,602.57,460.25,Hızlı Tedarik,Antalya Şube,38,434,6,999
+PRD0468,Samsung Telefon 40,Elektronik,Samsung,9831.98,6582.39,Hızlı Tedarik,Antalya Şube,40,259,8,999
+PRD0469,Sony Kulaklık 858,Elektronik,Sony,9712.58,7097.13,Kalite Tedarik,Ankara Şube,31,450,9,999
+PRD0470,Scholastic Puzzle 461,Kitap & Hobi,Scholastic,74.51,46.57,XYZ Dağıtım A.Ş.,Bursa Şube,22,115,14,999
+PRD0471,Playmobil Yapı Blokları 328,Oyuncak,Playmobil,383.87,270.42,Hızlı Tedarik,Adana Şube,13,335,2,999
+PRD0472,Samsung Televizyon 656,Elektronik,Samsung,877.16,648.63,Hızlı Tedarik,İzmir Şube,49,398,11,999
+PRD0473,Pepsi Bisküvi 416,Gıda & İçecek,Pepsi,18.74,11.59,ABC Tedarik Ltd.,Konya Şube,41,427,3,156
+PRD0474,Maybelline Ruj 965,Kozmetik,Maybelline,142.04,88.29,XYZ Dağıtım A.Ş.,İzmir Şube,13,358,7,999
+PRD0475,Scholastic Puzzle 306,Kitap & Hobi,Scholastic,44.56,27.98,XYZ Dağıtım A.Ş.,Antalya Şube,30,449,1,999
+PRD0476,Philips Çarşaf 992,Ev & Yaşam,Philips,1270.34,793.44,Kalite Tedarik,Antalya Şube,25,271,11,999
+PRD0477,Puma Mat 587,Spor & Outdoor,Puma,782.45,557.3,Modern Lojistik,Bursa Şube,9,222,4,999
+PRD0478,H&M Pantolon 517,Giyim,H&M,207.7,164.1,Hızlı Tedarik,İzmir Şube,36,454,1,999
+PRD0479,Penguin Roman 403,Kitap & Hobi,Penguin,150.56,104.71,Modern Lojistik,Bursa Şube,47,313,5,999
+PRD0480,Nestle Bisküvi 38,Gıda & İçecek,Nestle,108.32,82.89,Modern Lojistik,Gaziantep Şube,40,329,10,108
+PRD0481,Philips Yastık 703,Ev & Yaşam,Philips,2023.73,1526.88,Hızlı Tedarik,Adana Şube,49,222,9,999
+PRD0482,Unilever Kuruyemiş 84,Gıda & İçecek,Unilever,144.72,95.4,Hızlı Tedarik,Konya Şube,17,179,5,270
+PRD0483,LEGO Yapı Blokları 167,Oyuncak,LEGO,157.35,124.52,XYZ Dağıtım A.Ş.,Konya Şube,7,103,13,999
+PRD0484,Fisher-Price Oyun Seti 116,Oyuncak,Fisher-Price,171.73,133.4,XYZ Dağıtım A.Ş.,Gaziantep Şube,49,145,7,999
+PRD0485,Random House Müzik Aleti 214,Kitap & Hobi,Random House,33.16,23.41,Güvenilir Dağıtım,Konya Şube,21,183,12,999
+PRD0486,Penguin Bilim Kitabı 680,Kitap & Hobi,Penguin,172.03,131.51,Kalite Tedarik,Ankara Şube,28,318,9,999
+PRD0487,Vestel Halı 549,Ev & Yaşam,Vestel,1755.92,1141.53,Hızlı Tedarik,Adana Şube,21,105,13,999
+PRD0488,L'Oreal Ruj 179,Kozmetik,L'Oreal,350.33,222.95,Güvenilir Dağıtım,İstanbul Merkez,10,389,10,999
+PRD0489,Hasbro Oyun Seti 98,Oyuncak,Hasbro,120.26,84.45,Güvenilir Dağıtım,Antalya Şube,40,345,7,999
+PRD0490,Philips Çarşaf 254,Ev & Yaşam,Philips,226.63,145.22,XYZ Dağıtım A.Ş.,İstanbul Merkez,49,147,3,999
+PRD0491,Philips Halı 118,Ev & Yaşam,Philips,851.53,641.01,Güvenilir Dağıtım,Gaziantep Şube,22,133,2,999
+PRD0492,HarperCollins Bilim Kitabı 289,Kitap & Hobi,HarperCollins,18.56,13.75,XYZ Dağıtım A.Ş.,Antalya Şube,42,441,11,999
+PRD0493,Koton Elbise 697,Giyim,Koton,266.37,166.72,Güvenilir Dağıtım,Gaziantep Şube,7,321,10,999
+PRD0494,Nivea Şampuan 773,Kozmetik,Nivea,106.11,66.44,Güvenilir Dağıtım,İzmir Şube,26,174,8,999
+PRD0495,Huawei Telefon 642,Elektronik,Huawei,3456.67,2240.87,ABC Tedarik Ltd.,Adana Şube,35,456,5,999
+PRD0496,Hasbro Araba 213,Oyuncak,Hasbro,294.05,230.46,ABC Tedarik Ltd.,Bursa Şube,38,190,8,999
+PRD0497,Fisher-Price Top 203,Oyuncak,Fisher-Price,595.58,418.22,Kalite Tedarik,Antalya Şube,47,461,13,999
+PRD0498,Columbia Spor Çantası 155,Spor & Outdoor,Columbia,483.11,298.69,Modern Lojistik,Bursa Şube,39,115,13,999
+PRD0499,Danone Su 757,Gıda & İçecek,Danone,55.17,40.7,XYZ Dağıtım A.Ş.,İstanbul Merkez,46,239,12,151
+PRD0500,Random House Puzzle 658,Kitap & Hobi,Random House,53.51,37.89,XYZ Dağıtım A.Ş.,Gaziantep Şube,6,294,14,999
